@@ -27,40 +27,7 @@ npm install
 npx expo start
 ```
 
-Then press `i` for iOS simulator, `a` for Android emulator, or scan the QR code with Expo Go on a physical device.
-
-## Downloads (pre-built installs)
-
-Store the binaries **outside the repo** as **GitHub Release assets** (recommended): on GitHub go to **Releases → Draft a new release**, pick a tag (e.g. `v1.0.0`), then **attach** your `*.apk` (and optional `.ipa` only for narrow ad-hoc use). That keeps the git history small and gives you stable URLs.
-
-| Platform | Link |
-|----------|------|
-| **Android (APK)** | [Latest release](https://github.com/YOUR_GITHUB_USER/YOUR_REPO_NAME/releases/latest) — under **Assets**, download the `.apk` file |
-| **iOS** | No universal “download APK” equivalent: use a **[TestFlight](https://developer.apple.com/testflight/)** public link or **[App Store](https://developer.apple.com/app-store/)** page once you ship; paste that URL here |
-
-**Direct APK link example** (after you upload `girigo-preview.apk` to release `v1.0.0`):  
-`https://github.com/YOUR_GITHUB_USER/YOUR_REPO_NAME/releases/download/v1.0.0/girigo-preview.apk`
-
 Other options if you prefer: keep builds only on **[Expo EAS](https://expo.dev)** (download from the dashboard; links are tied to your account), or upload to **another host** (S3, Cloudflare R2, etc.) and link from the README—the pattern is the same.
-
-## Installable builds (without the App Store / Play Store)
-
-Store-style distribution needs developer accounts. From this repo you can still produce installable binaries:
-
-### Android APK (side-loadable)
-
-1. Create a free [Expo](https://expo.dev) account and install EAS CLI: `npm i -g eas-cli`
-2. In the project root: `eas login` then `eas build:configure`
-3. Build an APK: `eas build -p android --profile preview`
-
-Download the **APK** from the build page and install on Android (allow “install unknown apps” as your device requires).
-
-### iOS
-
-Apple does not allow arbitrary public APK-style installs. Typical options:
-
-- **TestFlight** (Apple Developer Program) via EAS: `eas build -p ios` then submit with EAS Submit, or  
-- Run on your own iPhone from Xcode with a development team after `npx expo prebuild` and opening the `ios` project.
 
 ## Privacy
 
@@ -72,6 +39,3 @@ Apple does not allow arbitrary public APK-style installs. Typical options:
 - [Expo](https://expo.dev) (React Native) — one codebase for Android and iOS
 - `expo-camera`, `expo-av`, `expo-media-library`, `expo-file-system` (legacy FS API for stable paths)
 
-## License
-
-Private / set your own — add a `LICENSE` file if you open-source the fork publicly.
